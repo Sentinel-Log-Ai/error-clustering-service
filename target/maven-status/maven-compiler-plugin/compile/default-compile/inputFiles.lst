@@ -1,0 +1,7 @@
+C:\Users\ay248\OneDrive\Desktop\ai-log-analyzer\error-clustering-service\src\main\java\com\loganalyzer\clustering\ClusteringServiceApplication.java
+C:\Users\ay248\OneDrive\Desktop\ai-log-analyzer\error-clustering-service\src\main\java\com\loganalyzer\clustering\config\KafkaConfig.java
+C:\Users\ay248\OneDrive\Desktop\ai-log-analyzer\error-clustering-service\src\main\java\com\loganalyzer\clustering\EnableJpaRepositories.java
+C:\Users\ay248\OneDrive\Desktop\ai-log-analyzer\error-clustering-service\src\main\java\com\loganalyzer\clustering\consumer\ParsedLogConsumer.java
+C:\Users\ay248\OneDrive\Desktop\ai-log-analyzer\error-clustering-service\src\main\java\com\loganalyzer\clustering\model\ClusterPattern.java
+C:\Users\ay248\OneDrive\Desktop\ai-log-analyzer\error-clustering-service\src\main\java\com\loganalyzer\clustering\service\PatternMatcher.java
+C:\Users\ay248\OneDrive\Desktop\ai-log-analyzer\error-clustering-service\src\main\java\com\loganalyzer\clustering\service\ClusteringService.java
